@@ -5,13 +5,13 @@ import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion"
 const HER_NAME = "LUV Jii";
 const HIS_NAME = "Softy";
 const PHOTOS = [
-  { src: "/photos/IMG-20261214-WA0120.jpg", caption: "The night everything felt easy" },
-  { src: "/photos/IMG-20261214-WA0121.jpg", caption: "You, laughing at me" },
-  { src: "/photos/IMG-20261214-WA0123.jpg", caption: "My favourite quiet afternoon" },
-  { src: "/photos/IMG-20261214-WA0125.jpg", caption: "Us, before I forgot to be careful" },
+  { src: "/photos/1.jpg", caption: "The night everything felt easy" },
+  { src: "/photos/2.jpg", caption: "You, laughing at me" },
+  { src: "/photos/3.jpg", caption: "My favourite quiet afternoon" },
+  { src: "/photos/4.jpg", caption: "Us, before I forgot to be careful" },
 ];
 const LETTER = [
-"Or jo message hoga (bby dekho manta hu galti hui hai tumhara gussa hona bhi smjhta hu lekin plzzz mujhe maaf krrdo dekho tumhara hi hu kasm se dil se sorry apni neend pe kaam kruga ache se or usse zada tumhe inform krne pe i miss you 🥺👉🏻👈🏻"  
+"Bby dekho manta hu galti hui hai tumhara gussa hona bhi smjhta hu lekin plzzz mujhe maaf krrdo dekho tumhara hi hu kasm se dil se sorry apni neend pe kaam kruga ache se or usse zada tumhe inform krne pe i miss you 🥺👉🏻👈🏻"  
 ];
 
 /* ───────────────────────── Design tokens ───────────────────────── */
